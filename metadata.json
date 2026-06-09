@@ -1,0 +1,6 @@
+{
+  "name": "자기소개 및 포트폴리오",
+  "description": "자신의 소개, 경력, 기술 스택 및 프로젝트를 멋지게 소개하고 편집할 수 있는 대화형 자기소개 페이지입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
